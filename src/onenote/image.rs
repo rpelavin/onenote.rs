@@ -13,6 +13,7 @@ use crate::onestore::object_space::ObjectSpace;
 /// [\[MS-ONE\] 2.2.24]: https://docs.microsoft.com/en-us/openspecs/office_file_formats/ms-one/b7bb4d1a-2a57-4819-9eb4-5a2ce8cf210f
 #[derive(Clone, PartialEq, PartialOrd, Debug)]
 pub struct Image {
+    pub(crate) id: ExGuid,
     pub(crate) data: Option<Vec<u8>>,
     pub(crate) extension: Option<String>,
 
@@ -48,6 +49,11 @@ pub struct Image {
 }
 
 impl Image {
+    /// The stable ExGuid identifier for this image.
+    pub fn id(&self) -> ExGuid {
+        self.id
+    }
+
     /// The image's binary data.
     ///
     /// If `None` this means that the image data hasn't been uploaded yet.
@@ -226,6 +232,7 @@ pub(crate) fn parse_image(image_id: ExGuid, space: &ObjectSpace) -> Result<Image
         .collect::<Result<_>>()?;
 
     let image = Image {
+        id: image_id,
         data,
         extension,
         layout_max_width: node.layout_max_width,

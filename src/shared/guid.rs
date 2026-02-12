@@ -12,7 +12,7 @@ use uuid::Uuid;
 ///
 /// [\[1\]]: https://stackoverflow.com/questions/10190817/guid-byte-order-in-net
 /// [\[2\]]: https://docs.microsoft.com/en-us/dotnet/api/system.guid.tobytearray?view=net-5.0#remarks
-#[derive(Clone, Copy, PartialEq, Hash, Eq)]
+#[derive(Clone, Copy, PartialEq, PartialOrd, Ord, Hash, Eq)]
 pub struct Guid(pub Uuid);
 
 impl Guid {
@@ -54,7 +54,8 @@ impl Guid {
         Guid(Uuid::nil())
     }
 
-    pub(crate) fn is_nil(&self) -> bool {
+    /// Returns `true` if this GUID is the nil (all-zero) GUID.
+    pub fn is_nil(&self) -> bool {
         self.0.is_nil()
     }
 }

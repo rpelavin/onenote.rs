@@ -12,6 +12,7 @@ use crate::onestore::object_space::ObjectSpace;
 /// [\[MS-ONE\] 2.2.32]: https://docs.microsoft.com/en-us/openspecs/office_file_formats/ms-one/a665b5ad-ff40-4c0c-9e42-4b707254dc3f
 #[derive(Clone, PartialEq, PartialOrd, Debug)]
 pub struct EmbeddedFile {
+    pub(crate) id: ExGuid,
     pub(crate) filename: String,
     pub(crate) file_type: FileType,
     pub(crate) data: Vec<u8>,
@@ -26,6 +27,11 @@ pub struct EmbeddedFile {
 }
 
 impl EmbeddedFile {
+    /// The stable ExGuid identifier for this embedded file.
+    pub fn id(&self) -> ExGuid {
+        self.id
+    }
+
     /// The embedded file's original file name.
     ///
     /// See [\[MS-ONE\] 2.2.71].
@@ -104,6 +110,7 @@ pub(crate) fn parse_embedded_file(file_id: ExGuid, space: &ObjectSpace) -> Resul
     let container = embedded_file_container::parse(container_object)?;
 
     let file = EmbeddedFile {
+        id: file_id,
         filename: node.embedded_file_name,
         file_type: node.file_type,
         data: container.into_value(),

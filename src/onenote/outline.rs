@@ -14,6 +14,7 @@ use crate::onestore::object_space::ObjectSpace;
 /// [\[MS-ONE\] 2.2.20]: https://docs.microsoft.com/en-us/openspecs/office_file_formats/ms-one/b25fa331-e07e-474e-99c9-b3603b7bf937
 #[derive(Clone, Debug)]
 pub struct Outline {
+    pub(crate) id: ExGuid,
     pub(crate) child_level: u8,
     pub(crate) list_spacing: Option<f32>,
     pub(crate) indents: Vec<f32>,
@@ -33,6 +34,11 @@ pub struct Outline {
 }
 
 impl Outline {
+    /// The stable ExGuid identifier for this outline.
+    pub fn id(&self) -> ExGuid {
+        self.id
+    }
+
     /// Contents of this outline.
     pub fn items(&self) -> &[OutlineItem] {
         &self.items
@@ -205,6 +211,7 @@ impl OutlineGroup {
 /// [\[MS-ONE\] 2.2.21]: https://docs.microsoft.com/en-us/openspecs/office_file_formats/ms-one/d47760a6-6f1f-4fd5-b2ad-a51fe5a72c21
 #[derive(Clone, Debug)]
 pub struct OutlineElement {
+    pub(crate) id: ExGuid,
     pub(crate) contents: Vec<Content>,
 
     pub(crate) list_contents: Vec<List>,
@@ -215,6 +222,11 @@ pub struct OutlineElement {
 }
 
 impl OutlineElement {
+    /// The stable ExGuid identifier for this outline element.
+    pub fn id(&self) -> ExGuid {
+        self.id
+    }
+
     /// The outline element's contents.
     pub fn contents(&self) -> &[Content] {
         &self.contents
@@ -269,6 +281,7 @@ pub(crate) fn parse_outline(outline_id: ExGuid, space: &ObjectSpace) -> Result<O
         .collect::<Result<_>>()?;
 
     let outline = Outline {
+        id: outline_id,
         items,
         child_level: data.child_level,
         list_spacing: data.list_spacing,
@@ -362,6 +375,7 @@ pub(crate) fn parse_outline_element(
         .collect::<Result<_>>()?;
 
     let element = OutlineElement {
+        id: element_id,
         child_level: data.child_level,
         list_spacing: data.list_spacing,
         children,

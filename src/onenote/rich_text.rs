@@ -31,6 +31,7 @@ use itertools::Itertools;
 /// substring.
 #[derive(Clone, Debug)]
 pub struct RichText {
+    pub(crate) id: ExGuid,
     pub(crate) text: String,
 
     pub(crate) text_run_formatting: Vec<ParagraphStyling>,
@@ -51,6 +52,11 @@ pub struct RichText {
 }
 
 impl RichText {
+    /// The stable ExGuid identifier for this rich text element.
+    pub fn id(&self) -> ExGuid {
+        self.id
+    }
+
     /// The paragraph text content.
     pub fn text(&self) -> &str {
         &self.text
@@ -483,6 +489,7 @@ pub(crate) fn parse_rich_text(content_id: ExGuid, space: &ObjectSpace) -> Result
     };
 
     let text = RichText {
+        id: content_id,
         text,
         embedded_objects,
         text_run_formatting: styles,
@@ -522,6 +529,7 @@ fn parse_embedded_ink_data(
 
     let data = EmbeddedInkContainer {
         ink: Ink {
+            id: embedded_id,
             ink_strokes: strokes,
             bounding_box: bb,
             offset_horizontal: data.offset_horiz,

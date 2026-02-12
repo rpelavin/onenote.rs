@@ -1,5 +1,6 @@
 ---
 source: tests/lib.rs
+assertion_line: 34
 expression: parser.parse_section(&path).unwrap()
 ---
 Section {
@@ -8,10 +9,12 @@ Section {
         PageSeries {
             pages: [
                 Page {
+                    id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 17},
                     title: Some(
                         Title {
                             contents: [
                                 Outline {
+                                    id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 21},
                                     child_level: 1,
                                     list_spacing: None,
                                     indents: [
@@ -43,9 +46,11 @@ Section {
                                     items: [
                                         Element(
                                             OutlineElement {
+                                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 50},
                                                 contents: [
                                                     RichText(
                                                         RichText {
+                                                            id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 49},
                                                             text: "Note",
                                                             text_run_formatting: [
                                                                 ParagraphStyling {
@@ -131,6 +136,7 @@ Section {
                                     ],
                                 },
                                 Outline {
+                                    id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 38},
                                     child_level: 1,
                                     list_spacing: None,
                                     indents: [
@@ -158,9 +164,11 @@ Section {
                                     items: [
                                         Element(
                                             OutlineElement {
+                                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 39},
                                                 contents: [
                                                     RichText(
                                                         RichText {
+                                                            id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 40},
                                                             text: "Samstag, 5. August 2023",
                                                             text_run_formatting: [
                                                                 ParagraphStyling {
@@ -247,9 +255,11 @@ Section {
                                         ),
                                         Element(
                                             OutlineElement {
+                                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 41},
                                                 contents: [
                                                     RichText(
                                                         RichText {
+                                                            id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 42},
                                                             text: "21:48",
                                                             text_run_formatting: [
                                                                 ParagraphStyling {
@@ -377,6 +387,7 @@ Section {
                     contents: [
                         Outline(
                             Outline {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 70},
                                 child_level: 1,
                                 list_spacing: None,
                                 indents: [
@@ -410,9 +421,11 @@ Section {
                                 items: [
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 76},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 75},
                                                         text: "This is rich text.",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -495,9 +508,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{9AEB5BD9-B90D-40DB-A2A6-08F817A26F62}, 69},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{9AEB5BD9-B90D-40DB-A2A6-08F817A26F62}, 84},
                                                         text: "The big brown fox jumps over the lazy dog.",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -597,6 +612,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 176},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -773,6 +789,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 180},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -921,6 +938,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 184},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -1025,6 +1043,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 188},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -1397,6 +1416,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 192},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -1665,6 +1685,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 196},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -2209,6 +2230,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 200},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -2645,6 +2667,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 215},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -2865,6 +2888,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 219},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -2961,6 +2985,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 223},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -3017,6 +3042,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 227},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -3229,6 +3255,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 231},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -3293,6 +3320,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 235},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -3425,6 +3453,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 239},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -3513,6 +3542,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 243},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -3821,6 +3851,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 247},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -4429,6 +4460,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{6E769158-DACA-4155-8DAC-C4CB10F0C90B}, 253},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -5693,6 +5725,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 2},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -6177,6 +6210,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 6},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -6657,6 +6691,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 10},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -6993,6 +7028,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 14},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -7161,6 +7197,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 18},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -7357,6 +7394,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 23},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -7949,6 +7987,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 27},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -8297,6 +8336,7 @@ Section {
                         ),
                         Outline(
                             Outline {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 30},
                                 child_level: 1,
                                 list_spacing: None,
                                 indents: [
@@ -8330,9 +8370,11 @@ Section {
                                 items: [
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 53},
                                             contents: [
                                                 Image(
                                                     Image {
+                                                        id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 55},
                                                         data: Some(
                                                             [
                                                                 137,
@@ -663361,9 +663403,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 56},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 57},
                                                         text: "",
                                                         text_run_formatting: [],
                                                         text_run_indices: [],
@@ -663438,6 +663482,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 83},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -663526,6 +663571,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 87},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -663762,6 +663808,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 92},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -664146,6 +664193,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 96},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -664694,6 +664742,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 102},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -664826,6 +664875,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 106},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -664894,6 +664944,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 110},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -664986,6 +665037,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 114},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -665130,6 +665182,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 119},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -665302,6 +665355,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 123},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -665466,6 +665520,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{B55D69D8-3FE9-4852-B88E-6C6CAE89CFEA}, 127},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -665634,6 +665689,7 @@ Section {
                         ),
                         Outline(
                             Outline {
+                                id: ExGuid {{9AEB5BD9-B90D-40DB-A2A6-08F817A26F62}, 91},
                                 child_level: 1,
                                 list_spacing: None,
                                 indents: [
@@ -665667,9 +665723,11 @@ Section {
                                 items: [
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{9AEB5BD9-B90D-40DB-A2A6-08F817A26F62}, 92},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{9AEB5BD9-B90D-40DB-A2A6-08F817A26F62}, 93},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {

@@ -83,6 +83,12 @@ pub(crate) type Reader<'a, 'b> = &'b mut reader::Reader<'a>;
 
 pub use crate::onenote::Parser;
 
+/// Stable identifiers assigned by OneNote to each element.
+pub mod id {
+    pub use crate::fsshttpb::data::exguid::ExGuid;
+    pub use crate::shared::guid::Guid;
+}
+
 /// The data that represents a OneNote notebook.
 pub mod notebook {
     pub use crate::onenote::notebook::Notebook;

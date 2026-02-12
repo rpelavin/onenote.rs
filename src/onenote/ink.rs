@@ -8,6 +8,7 @@ use crate::onestore::object_space::ObjectSpace;
 /// An ink object.
 #[derive(Clone, Debug)]
 pub struct Ink {
+    pub(crate) id: ExGuid,
     pub(crate) ink_strokes: Vec<InkStroke>,
     pub(crate) bounding_box: Option<InkBoundingBox>,
 
@@ -16,6 +17,11 @@ pub struct Ink {
 }
 
 impl Ink {
+    /// The stable ExGuid identifier for this ink object.
+    pub fn id(&self) -> ExGuid {
+        self.id
+    }
+
     /// The ink strokes contained in this ink object.
     pub fn ink_strokes(&self) -> &[InkStroke] {
         &self.ink_strokes
@@ -174,6 +180,7 @@ pub(crate) fn parse_ink(ink_container_id: ExGuid, space: &ObjectSpace) -> Result
         Some(id) => id,
         None => {
             return Ok(Ink {
+                id: ink_container_id,
                 ink_strokes: vec![],
                 bounding_box: None,
                 offset_horizontal: container.offset_from_parent_horiz,
@@ -190,6 +197,7 @@ pub(crate) fn parse_ink(ink_container_id: ExGuid, space: &ObjectSpace) -> Result
     )?;
 
     Ok(Ink {
+        id: ink_container_id,
         ink_strokes,
         bounding_box,
         offset_horizontal: container.offset_from_parent_horiz,

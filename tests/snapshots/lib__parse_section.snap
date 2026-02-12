@@ -1,5 +1,6 @@
 ---
 source: tests/lib.rs
+assertion_line: 10
 expression: parser.parse_section(&path).unwrap()
 ---
 Section {
@@ -8,10 +9,12 @@ Section {
         PageSeries {
             pages: [
                 Page {
+                    id: ExGuid {{0439039E-1AE8-2343-B5A6-A1E52D738E5F}, 1},
                     title: Some(
                         Title {
                             contents: [
                                 Outline {
+                                    id: ExGuid {{43F366E0-0D66-0249-8C2B-E26FD93A29AF}, 14},
                                     child_level: 1,
                                     list_spacing: None,
                                     indents: [
@@ -52,9 +55,11 @@ Section {
                                     items: [
                                         Element(
                                             OutlineElement {
+                                                id: ExGuid {{43F366E0-0D66-0249-8C2B-E26FD93A29AF}, 15},
                                                 contents: [
                                                     RichText(
                                                         RichText {
+                                                            id: ExGuid {{43F366E0-0D66-0249-8C2B-E26FD93A29AF}, 16},
                                                             text: "Test Page",
                                                             text_run_formatting: [
                                                                 ParagraphStyling {
@@ -144,6 +149,7 @@ Section {
                                     ],
                                 },
                                 Outline {
+                                    id: ExGuid {{43F366E0-0D66-0249-8C2B-E26FD93A29AF}, 20},
                                     child_level: 1,
                                     list_spacing: None,
                                     indents: [
@@ -182,9 +188,11 @@ Section {
                                     items: [
                                         Element(
                                             OutlineElement {
+                                                id: ExGuid {{43F366E0-0D66-0249-8C2B-E26FD93A29AF}, 21},
                                                 contents: [
                                                     RichText(
                                                         RichText {
+                                                            id: ExGuid {{43F366E0-0D66-0249-8C2B-E26FD93A29AF}, 22},
                                                             text: "Tuesday, 27. October 2020",
                                                             text_run_formatting: [
                                                                 ParagraphStyling {
@@ -291,9 +299,11 @@ Section {
                                         ),
                                         Element(
                                             OutlineElement {
+                                                id: ExGuid {{43F366E0-0D66-0249-8C2B-E26FD93A29AF}, 24},
                                                 contents: [
                                                     RichText(
                                                         RichText {
+                                                            id: ExGuid {{43F366E0-0D66-0249-8C2B-E26FD93A29AF}, 25},
                                                             text: "11:47",
                                                             text_run_formatting: [
                                                                 ParagraphStyling {
@@ -431,6 +441,7 @@ Section {
                     contents: [
                         Outline(
                             Outline {
+                                id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 10},
                                 child_level: 1,
                                 list_spacing: None,
                                 indents: [
@@ -466,9 +477,11 @@ Section {
                                 items: [
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 11},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 12},
                                                         text: "ABCDEF",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -557,9 +570,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 17},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 18},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -662,9 +677,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 14},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 15},
                                                         text: "ABCDEF",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -773,9 +790,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 21},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 22},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -862,9 +881,11 @@ Section {
                                             children: [
                                                 Element(
                                                     OutlineElement {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 24},
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 25},
                                                                     text: "ABCDEF",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -989,9 +1010,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 20},
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 21},
                                                                     text: "ABCDEFG",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -1130,9 +1153,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 10},
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 11},
                                                                     text: "ABCDEFGH",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -1269,9 +1294,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 28},
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 29},
                                                                     text: "",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -1360,9 +1387,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 87},
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 88},
                                                                     text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore \u{fddf}HYPERLINK \"https://example.com\"magna aliquyam erat, sed diam voluptua.",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -1948,9 +1977,11 @@ Section {
                                                         children: [
                                                             Element(
                                                                 OutlineElement {
+                                                                    id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 93},
                                                                     contents: [
                                                                         RichText(
                                                                             RichText {
+                                                                                id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 94},
                                                                                 text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                                 text_run_formatting: [
                                                                                     ParagraphStyling {
@@ -2037,9 +2068,11 @@ Section {
                                                                     children: [
                                                                         Element(
                                                                             OutlineElement {
+                                                                                id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 101},
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 102},
                                                                                             text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -2134,9 +2167,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 113},
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 114},
                                                                     text: "",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -2239,9 +2274,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 110},
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 111},
                                                                     text: "http://example.com/",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -2347,9 +2384,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 113},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 114},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -2450,9 +2489,11 @@ Section {
                                             children: [
                                                 Element(
                                                     OutlineElement {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 107},
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 108},
                                                                     text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -2558,9 +2599,11 @@ Section {
                                                         children: [
                                                             Element(
                                                                 OutlineElement {
+                                                                    id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 129},
                                                                     contents: [
                                                                         RichText(
                                                                             RichText {
+                                                                                id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 130},
                                                                                 text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                                 text_run_formatting: [
                                                                                     ParagraphStyling {
@@ -2666,9 +2709,11 @@ Section {
                                                                     children: [
                                                                         Element(
                                                                             OutlineElement {
+                                                                                id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 152},
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 153},
                                                                                             text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -2785,9 +2830,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 201},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 202},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -2888,9 +2935,11 @@ Section {
                                             children: [
                                                 Element(
                                                     OutlineElement {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 204},
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 205},
                                                                     text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -3012,9 +3061,11 @@ Section {
                                                         children: [
                                                             Element(
                                                                 OutlineElement {
+                                                                    id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 212},
                                                                     contents: [
                                                                         RichText(
                                                                             RichText {
+                                                                                id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 213},
                                                                                 text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                                 text_run_formatting: [
                                                                                     ParagraphStyling {
@@ -3136,9 +3187,11 @@ Section {
                                                                     children: [
                                                                         Element(
                                                                             OutlineElement {
+                                                                                id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 220},
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 221},
                                                                                             text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -3268,9 +3321,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 228},
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 229},
                                                                     text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -3394,9 +3449,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 238},
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 239},
                                                                     text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -3520,9 +3577,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 246},
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 247},
                                                                     text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -3651,9 +3710,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 177},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 178},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -3742,9 +3803,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 181},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 182},
                                                         text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -3847,9 +3910,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 189},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 190},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -3938,9 +4003,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 192},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{00C3D00F-2962-CB41-987D-6534A8D91415}, 193},
                                                         text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -4043,9 +4110,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 22},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 23},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -4134,9 +4203,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 25},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 26},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -4225,9 +4296,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 31},
                                             contents: [
                                                 Table(
                                                     Table {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 32},
                                                         rows: 2,
                                                         cols: 3,
                                                         contents: [
@@ -4236,9 +4309,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 56},
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 57},
                                                                                             text: "A",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -4353,9 +4428,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 48},
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 49},
                                                                                             text: "B",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -4470,9 +4547,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 45},
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 46},
                                                                                             text: "C",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -4591,9 +4670,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 41},
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 42},
                                                                                             text: "1",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -4708,9 +4789,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 38},
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 39},
                                                                                             text: "2",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -4825,9 +4908,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 35},
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 36},
                                                                                             text: "3",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -4970,9 +5055,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 64},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 65},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -5061,9 +5148,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 67},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 68},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -5152,9 +5241,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 73},
                                             contents: [
                                                 Table(
                                                     Table {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 74},
                                                         rows: 1,
                                                         cols: 2,
                                                         contents: [
@@ -5163,9 +5254,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 70},
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 71},
                                                                                             text: "A",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -5268,9 +5361,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 80},
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 81},
                                                                                             text: "B",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -5407,9 +5502,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 82},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 83},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -5498,9 +5595,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 85},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 86},
                                                         text: "𝑎=𝑏",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -5601,9 +5700,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 90},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 91},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -5692,9 +5793,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 100},
                                             contents: [
                                                 Image(
                                                     Image {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 103},
                                                         data: Some(
                                                             [
                                                                 255,
@@ -96741,9 +96844,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 105},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 106},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -96846,9 +96951,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 108},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 109},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -96954,6 +97061,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 138},
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -98232,6 +98340,7 @@ Section {
                         ),
                         Outline(
                             Outline {
+                                id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 142},
                                 child_level: 1,
                                 list_spacing: None,
                                 indents: [
@@ -98267,9 +98376,11 @@ Section {
                                 items: [
                                     Element(
                                         OutlineElement {
+                                            id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 143},
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        id: ExGuid {{8DA0E8EA-657E-C247-B440-7D00A916A665}, 144},
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {

@@ -9,14 +9,17 @@ use std::fmt;
 /// See [\[MS-FSSHTTPB\] 2.2.1.7].
 ///
 /// [\[MS-FSSHTTPB\] 2.2.1.7]: https://docs.microsoft.com/en-us/openspecs/sharepoint_protocols/ms-fsshttpb/bff58e9f-8222-4fbb-b112-5826d5febedd
-#[derive(Clone, Copy, PartialEq, Hash, Eq)]
+#[derive(Clone, Copy, PartialEq, PartialOrd, Ord, Hash, Eq)]
 pub struct ExGuid {
+    /// The GUID component.
     pub guid: Guid,
+    /// The extended value component.
     pub value: u32,
 }
 
 impl ExGuid {
-    pub(crate) fn is_nil(&self) -> bool {
+    /// Returns `true` if this ExGuid is nil (zero GUID and zero value).
+    pub fn is_nil(&self) -> bool {
         self.guid.is_nil() && self.value == 0
     }
 
@@ -97,6 +100,12 @@ impl ExGuid {
         }
 
         Ok(values)
+    }
+}
+
+impl fmt::Display for ExGuid {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        write!(f, "{}-{}", self.guid.0.as_hyphenated(), self.value)
     }
 }
 

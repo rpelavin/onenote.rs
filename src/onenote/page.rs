@@ -14,6 +14,7 @@ use crate::onestore::object_space::ObjectSpace;
 /// [\[MS-ONE\] 2.2.19]: https://docs.microsoft.com/en-us/openspecs/office_file_formats/ms-one/e381b7c7-b434-43a2-ba23-0d08bafd281a
 #[derive(Clone, Debug)]
 pub struct Page {
+    id: ExGuid,
     title: Option<Title>,
     level: i32,
     author: Option<String>,
@@ -22,6 +23,11 @@ pub struct Page {
 }
 
 impl Page {
+    /// The stable ExGuid identifier for this page.
+    pub fn id(&self) -> ExGuid {
+        self.id
+    }
+
     /// The page's title element.
     ///
     /// See [\[MS-ONE\] 2.2.64].
@@ -164,6 +170,7 @@ pub(crate) fn parse_page(page_space: &ObjectSpace) -> Result<Page> {
         .collect::<Result<_>>()?;
 
     Ok(Page {
+        id: page_space.id(),
         title,
         level,
         author: data.author.map(|author| author.into_value()),
