@@ -1,5 +1,6 @@
 ---
 source: tests/lib.rs
+assertion_line: 10
 expression: parser.parse_section(&path).unwrap()
 ---
 Section {
@@ -8,10 +9,12 @@ Section {
         PageSeries {
             pages: [
                 Page {
+                    content_hash: ContentHash(9f68f5e70d5534dd5e46d00fd2bc122493bed43b38c44a21d6a97990cd32e48c),
                     title: Some(
                         Title {
                             contents: [
                                 Outline {
+                                    content_hash: ContentHash(75d8b8ccd47710710c78e92ca394666c6548be86813ef09c77bfcffc4ec407ae),
                                     child_level: 1,
                                     list_spacing: None,
                                     indents: [
@@ -52,9 +55,11 @@ Section {
                                     items: [
                                         Element(
                                             OutlineElement {
+                                                content_hash: ContentHash(e3eab9e5beef3f7533e2522ac34e6a32f541ae3fc4a921053063cba29746c7ab),
                                                 contents: [
                                                     RichText(
                                                         RichText {
+                                                            content_hash: ContentHash(db6fe9f684eba89fec0d22b4ecdd642f735dc1d69520a35c221fd74a55ae550f),
                                                             text: "Test Page",
                                                             text_run_formatting: [
                                                                 ParagraphStyling {
@@ -144,6 +149,7 @@ Section {
                                     ],
                                 },
                                 Outline {
+                                    content_hash: ContentHash(7be5f5c461a8679fc124891738724a48be18bc5aaee1f9f0d37177d6de000e3e),
                                     child_level: 1,
                                     list_spacing: None,
                                     indents: [
@@ -182,9 +188,11 @@ Section {
                                     items: [
                                         Element(
                                             OutlineElement {
+                                                content_hash: ContentHash(0ed6c9b565b52a17e7c639c0167fe6d1ca78489e4f27382e7135176bc820bffc),
                                                 contents: [
                                                     RichText(
                                                         RichText {
+                                                            content_hash: ContentHash(ce6f97a2b99d09c01ba2cc18c6f2657bf3feb6c1f635b629dff324c056283f0b),
                                                             text: "Tuesday, 27. October 2020",
                                                             text_run_formatting: [
                                                                 ParagraphStyling {
@@ -291,9 +299,11 @@ Section {
                                         ),
                                         Element(
                                             OutlineElement {
+                                                content_hash: ContentHash(0ed6c9b565b52a17e7c639c0167fe6d1ca78489e4f27382e7135176bc820bffc),
                                                 contents: [
                                                     RichText(
                                                         RichText {
+                                                            content_hash: ContentHash(8daca8e0b0ea01cfce0748e16bc5feb5ef528f47e54794db05ba0919ba42a647),
                                                             text: "11:47",
                                                             text_run_formatting: [
                                                                 ParagraphStyling {
@@ -431,6 +441,7 @@ Section {
                     contents: [
                         Outline(
                             Outline {
+                                content_hash: ContentHash(3605ea068ce32c8362252b09837a79f935c4648ea3dd7fe3e481cd26f01cd9ed),
                                 child_level: 1,
                                 list_spacing: None,
                                 indents: [
@@ -466,9 +477,11 @@ Section {
                                 items: [
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(bc512957d36f492e7ae129ccca35469acdd38d5c601a344db679d055032fe1e3),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(76782771b73ae136eb3c0740c943797f9f4a39364a589e7cd13fd3e9a2057a8e),
                                                         text: "ABCDEF",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -557,9 +570,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(ceae8545dee2112bb07ccfa4d72eb90a492a5dafaf4cfa8785aa3438352bcebd),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(70e62b3331e3854ad34389ea5df68eba8d601d9123dc361e58fd1a4daa3305a5),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -662,9 +677,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(f94ea569124ef50e244e54cc6bc0b88346f8e5518f3dacb3419a3471bca364a4),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(f6d8dee18b17d36be34b1bee5c7e0cfe656ef87507f54d46a48fecef929ab660),
                                                         text: "ABCDEF",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -773,9 +790,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(56e21e4846c41ba4358c29963e5a34c0197a542dbc4f2ab5908ca044dd6e5b68),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(15803481437fa16ab676a6a3b3d514b3f8cd6ff6afabf9bb0fbf77fbe79fbb1a),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -862,9 +881,11 @@ Section {
                                             children: [
                                                 Element(
                                                     OutlineElement {
+                                                        content_hash: ContentHash(407bb32a68a62a3d8712f9f0b8321873e96f29ee13a8e5eb1bb65dcbc9c13096),
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    content_hash: ContentHash(a458f1ce3f5cfcb6942a24be7f2173a3ed7c70b7e9c6767ec912c3a02fa377dc),
                                                                     text: "ABCDEF",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -989,9 +1010,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        content_hash: ContentHash(5ca9ad0cac11dc8935e870c3a2c987fb70ac0fb4ce4937f1117b7cf64f8de0e5),
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    content_hash: ContentHash(4331dca8d3932c2b1f2e4936039f0dd8df63ab5f22581599b3f509d9c4ff3ddc),
                                                                     text: "ABCDEFG",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -1130,9 +1153,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        content_hash: ContentHash(a7cb4411854478bf9b40c228134efcfdc91c96d1ffab8ae0db2d3e45d377ba9e),
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    content_hash: ContentHash(43ceb50fb96ff4e4780fcd711f8db1e0d226e78107e0af5e1e0c7483cabb1e39),
                                                                     text: "ABCDEFGH",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -1269,9 +1294,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        content_hash: ContentHash(3aa36703f6dc2c7097330260ecf811b3d9b3ca65604422889180cc0c916e11c7),
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    content_hash: ContentHash(cbeee6b73484c44126479166d89746fcfe3eeff027575b27546229df6ddc0388),
                                                                     text: "",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -1360,9 +1387,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        content_hash: ContentHash(bfee519e9a3ad4d1e7ba9c618d0b95235fdcbacfc4a649eca8846901d8e98443),
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    content_hash: ContentHash(44d58bd0dd099e33fdf04a44dbe73ca6a552a6f25a476233ab6e74dac285dfb4),
                                                                     text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore \u{fddf}HYPERLINK \"https://example.com\"magna aliquyam erat, sed diam voluptua.",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -1948,9 +1977,11 @@ Section {
                                                         children: [
                                                             Element(
                                                                 OutlineElement {
+                                                                    content_hash: ContentHash(3f18d4c5f454506220119a38776d611fdcdcb9518bc55934ec2a4c66793a6ee6),
                                                                     contents: [
                                                                         RichText(
                                                                             RichText {
+                                                                                content_hash: ContentHash(4e5f49b6f255eafb3af3f5c40dcb67e60205c765a6d65260988fcba942301e80),
                                                                                 text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                                 text_run_formatting: [
                                                                                     ParagraphStyling {
@@ -2037,9 +2068,11 @@ Section {
                                                                     children: [
                                                                         Element(
                                                                             OutlineElement {
+                                                                                content_hash: ContentHash(500e7df7d641af7471060039233ce04d1843ff11d6ff4b7238840959aec0ee9e),
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            content_hash: ContentHash(1ddeefa025b82662262b19d9b282d671ad9241897c760c8f6b2147220d798eb8),
                                                                                             text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -2134,9 +2167,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        content_hash: ContentHash(17aea7dbe21fa6aa2461f943c7bd57b82186d956311ea984a5ed6788a00cccfe),
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    content_hash: ContentHash(6f5c1ff518af198f24b8733a266e59b67084053b08c2549f1d43844a7217b657),
                                                                     text: "",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -2239,9 +2274,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        content_hash: ContentHash(1d22ab0a81ffbf8a6ddb609ede09db967d564d131a7eddeb93d57ccea8c87b32),
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    content_hash: ContentHash(c0c34e6c4d3e6b31368fd0d037732839eadb2d9dc31bd7053f54d6d0bceb3a53),
                                                                     text: "http://example.com/",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -2347,9 +2384,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(2c26a2a85dd7d737920e3034631e1ed82e137e44ea9407cf550bf3bd670c8e0d),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(c72d53622eb6070be20a04b91b8435e418880b1f75ea62d32ca8a09d2369211e),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -2450,9 +2489,11 @@ Section {
                                             children: [
                                                 Element(
                                                     OutlineElement {
+                                                        content_hash: ContentHash(abe9293f537586b71070f96087c495937d316d93f7b816bdde93461936d1ca11),
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    content_hash: ContentHash(a667895daf8cfb1a7bbc9cb2cb9fdededb547c1cac198fb9c65f2d50364aa71f),
                                                                     text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -2558,9 +2599,11 @@ Section {
                                                         children: [
                                                             Element(
                                                                 OutlineElement {
+                                                                    content_hash: ContentHash(ac71eff9fad541f77e7a6e6cbad9d38649468b3137653f040c80014d896a26d9),
                                                                     contents: [
                                                                         RichText(
                                                                             RichText {
+                                                                                content_hash: ContentHash(9f3433110eb7d9a94ceea7967257e409789100c5f4202ca1ff645775b84ae28d),
                                                                                 text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                                 text_run_formatting: [
                                                                                     ParagraphStyling {
@@ -2666,9 +2709,11 @@ Section {
                                                                     children: [
                                                                         Element(
                                                                             OutlineElement {
+                                                                                content_hash: ContentHash(3d1867dea34a85aed669c35c0cd7f7deb093d2145c675c2c1e910ff0c751ad62),
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            content_hash: ContentHash(8608ed9c3fce25bf63eeba704b9aa0ef51cf954cb3da9d7cad2ded2f14c3aca8),
                                                                                             text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -2785,9 +2830,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(7fd3a64671f03ad4e32c257c03e4c10ccbb77e7c0b96b44f4652ac476f71da85),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(a0661ec5140013da0a1e3724d11cfec6a421cd782149489e0f784bc2f6707b12),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -2888,9 +2935,11 @@ Section {
                                             children: [
                                                 Element(
                                                     OutlineElement {
+                                                        content_hash: ContentHash(0513e3d9f91d6e127a433d581788e9777c97f47b07ce63c64ec040bddf68630f),
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    content_hash: ContentHash(9227c2be5a9c5ca8d2040006f57301d3f45897614ddea6d35f61e21aa8eabd89),
                                                                     text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -3012,9 +3061,11 @@ Section {
                                                         children: [
                                                             Element(
                                                                 OutlineElement {
+                                                                    content_hash: ContentHash(0513e3d9f91d6e127a433d581788e9777c97f47b07ce63c64ec040bddf68630f),
                                                                     contents: [
                                                                         RichText(
                                                                             RichText {
+                                                                                content_hash: ContentHash(9227c2be5a9c5ca8d2040006f57301d3f45897614ddea6d35f61e21aa8eabd89),
                                                                                 text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                                 text_run_formatting: [
                                                                                     ParagraphStyling {
@@ -3136,9 +3187,11 @@ Section {
                                                                     children: [
                                                                         Element(
                                                                             OutlineElement {
+                                                                                content_hash: ContentHash(ee81612be77072229660b6ae45419422067ce83d1a0c5e2b8aaa9235693a48db),
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            content_hash: ContentHash(c61b7f50339dd12b51ca22bfbffb930aa248aec81b93254d3af4e6e4579728cc),
                                                                                             text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -3268,9 +3321,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        content_hash: ContentHash(63b0c1945ee26f45062d9ec21fba94c29f911408e95aab2051728c09586db142),
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    content_hash: ContentHash(1bc38b2b79c25d998da635257b12491a097fd0519fdcce21922e8b9f01ac36b6),
                                                                     text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -3394,9 +3449,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        content_hash: ContentHash(9cc5adf20ffd7bd8cddaf5ee14343447fdde36080e6a0f12d254e49528468f3e),
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    content_hash: ContentHash(9f329d30e0eea7a6442977ad06911ee13ae18f384d0a029bf17cad1462afd67c),
                                                                     text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -3520,9 +3577,11 @@ Section {
                                                 ),
                                                 Element(
                                                     OutlineElement {
+                                                        content_hash: ContentHash(8ff60a2a744908d0a19ef78dd9241c4f7adbf2bd972cee3a32248cb62e91990a),
                                                         contents: [
                                                             RichText(
                                                                 RichText {
+                                                                    content_hash: ContentHash(f5c0693a095aebc30c400ad19e575f339521583a8e33a3f0e650f75d7fdcdd89),
                                                                     text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                                     text_run_formatting: [
                                                                         ParagraphStyling {
@@ -3651,9 +3710,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(6d1115e4e9b8352ff03db912abe3472682852502df173bf7e60d97f35c066206),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(f700a618a5572793c8b70d061ff6fd63bed450d765952b1b2cd34e2288e48191),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -3742,9 +3803,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(064befe34940942185c212a71259bd2a478fb73090975ae909bca10ee492874b),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(2f2344d321087d0c197b844ac8c0a03ea2666ba7e5f77fa6dc0c7221f1dee28e),
                                                         text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -3847,9 +3910,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(ba458104d4be625beb256a283bbc7c504280823793167eeaab50041d5a1f08a2),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(9d440190f906f6e7479145bff8bdef4874368f7585957948b9050846bf1f6ff2),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -3938,9 +4003,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(bd36e41fe01e97fdb5233537d5c6767a441d42d993b0b0fbf8f5b5770989da74),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(603ac7f82fda16fdaae66b4d12470bdbebd5c0e9a0b5f170b0b1b93014310b3b),
                                                         text: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -4043,9 +4110,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(86eb1f99d94a715ccc7436b47604c38fc1ab6a42db4096542fca53689e07bcf1),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(b726e2746d394417908cfeddd20462152ce412bff169ed03b301c7c98be9dbdc),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -4134,9 +4203,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(86eb1f99d94a715ccc7436b47604c38fc1ab6a42db4096542fca53689e07bcf1),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(b726e2746d394417908cfeddd20462152ce412bff169ed03b301c7c98be9dbdc),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -4225,9 +4296,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(8923b4af4418135532a9daefd24b941225bf179ac1e8c84d60f5e4e88b567d20),
                                             contents: [
                                                 Table(
                                                     Table {
+                                                        content_hash: ContentHash(a26ab25e1a88bdc8f092cc1e91b3dd4aafd01bd658d646084720359b1ef99302),
                                                         rows: 2,
                                                         cols: 3,
                                                         contents: [
@@ -4236,9 +4309,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                content_hash: ContentHash(c4843c6abcdf46da362b023b024647dab5dd0e63d01e82de95fdd7405fe9d822),
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            content_hash: ContentHash(020430e76483a384f59cb36bb371ddfcae22b2d99513c6353407f149805f8bee),
                                                                                             text: "A",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -4353,9 +4428,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                content_hash: ContentHash(d0a81696f42a751400dfb0d209f58f44c5eb4f4a51436efb95a2af34de0be293),
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            content_hash: ContentHash(6a64aa57d712a84115eafc2ea55e389cf712ecc665a6ca382d123aca6011fa3d),
                                                                                             text: "B",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -4470,9 +4547,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                content_hash: ContentHash(ebc03d292c6633b733d7b41d09aee7680c3013b0240ac8df2cdf4aaf1f61f096),
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            content_hash: ContentHash(c163a7fb9c4fc66f980d765bf3096de68de3e64c4786012fedbd59f1ef5cfc13),
                                                                                             text: "C",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -4591,9 +4670,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                content_hash: ContentHash(ebc03d292c6633b733d7b41d09aee7680c3013b0240ac8df2cdf4aaf1f61f096),
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            content_hash: ContentHash(08653744f2890f497f0b2021c23b21102f9a75bd1eec07d1672cc1d9dec536ca),
                                                                                             text: "1",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -4708,9 +4789,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                content_hash: ContentHash(ebc03d292c6633b733d7b41d09aee7680c3013b0240ac8df2cdf4aaf1f61f096),
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            content_hash: ContentHash(a4b56b37ca53570f600eac29ab7c21442453e220bd851fb58d749213a37c4eb3),
                                                                                             text: "2",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -4825,9 +4908,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                content_hash: ContentHash(759d91823d704d84dcd75a1faacf335997500b95495c523135c07bc0c6f317c7),
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            content_hash: ContentHash(c37fb7f9f4cf7acc04b09cbb1bc12fde267f2177b7de3d0975d5cf81aaeb7e61),
                                                                                             text: "3",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -4970,9 +5055,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(e9cea91ce15274afe970b12c9322cb9ccb285bad61be028dff7ae543524fc1c6),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(f30a1f978d34797e6dc06481b432b5e94d1745442134431bb84b01a4f221f554),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -5061,9 +5148,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(b2dc2286046dfcad35b26d6ebd405877d283e9df99eb43cb8c4819bcbf52f137),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(cdb15e641f5459c59db482f2c26738829ab304beb56ea9e054e6c0c7eaa58bfc),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -5152,9 +5241,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(bd87114646821b4e6d2e2b1c27a66f862b26ae80a0eada2e2912e9cbf887d7dc),
                                             contents: [
                                                 Table(
                                                     Table {
+                                                        content_hash: ContentHash(16031a6afd669cb5f39a0658aadd45a0ca0a8cd53240c1f9848e18744447a96e),
                                                         rows: 1,
                                                         cols: 2,
                                                         contents: [
@@ -5163,9 +5254,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                content_hash: ContentHash(abb93b06794c1ee2905cdc62c3cbf1a3557c4c0df0c2e6a077c9a06da6e476d8),
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            content_hash: ContentHash(e8822c94f7f580fa4bb772658ad25a51056049b33a73d4374ff7c14491594a39),
                                                                                             text: "A",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -5268,9 +5361,11 @@ Section {
                                                                     TableCell {
                                                                         contents: [
                                                                             OutlineElement {
+                                                                                content_hash: ContentHash(298f9f108e5c73073b516e7b90c5abc66e07077ff085c3256eaa38d62c8c8ba6),
                                                                                 contents: [
                                                                                     RichText(
                                                                                         RichText {
+                                                                                            content_hash: ContentHash(e915842a30ef71e1c74ba3201b051eaf87c7ee9994e2b863bb4d9859b31dab58),
                                                                                             text: "B",
                                                                                             text_run_formatting: [
                                                                                                 ParagraphStyling {
@@ -5407,9 +5502,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(3078e3aa6a0c23c1cc4042553c0b7635b22e1f2421d4be8376b173ef3aede820),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(8510c60544d9e6262ae94434f2a4f34a978ab70a1a5bdf90ac2f6c6be269c264),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -5498,9 +5595,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(bb47eede14d0bf88627dcdc7634f6db830457b8c2131974e8ab5ca01dac0ab0a),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(39995fd47b12ddd03458d085a02c02a5dd292c9228aa7585db24d6ea681f7aba),
                                                         text: "𝑎=𝑏",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -5601,9 +5700,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(33c9cda7da2f8443f5e64471bfcebf269520d2091a3958e1dcda907d83afdf31),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(7d37f8abe4b5f80089656718dbab4f7e265823ee5e0261cb8af825598ce1b321),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -5692,9 +5793,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(bca84904092657da4faff1723a098a04596578a22f1f0bc3f727f772edd639e1),
                                             contents: [
                                                 Image(
                                                     Image {
+                                                        content_hash: ContentHash(741512916b625fba4aaf9fdca668bd4f584f58dcacf1a16faa7e21463d4407ac),
                                                         data: Some(
                                                             [
                                                                 255,
@@ -96741,9 +96844,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(4fbde1468b5b9c00be7fc0d9e5ee50a388f1bdb472487051b3e2ed64ff16179a),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(59549dd6ab82f2e900b0ed9259e6a319cffa5aa5d4049dee03886a09bd94dc1d),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -96846,9 +96951,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(4fbde1468b5b9c00be7fc0d9e5ee50a388f1bdb472487051b3e2ed64ff16179a),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(59549dd6ab82f2e900b0ed9259e6a319cffa5aa5d4049dee03886a09bd94dc1d),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -96954,6 +97061,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(35f27e4ec980c9aa7bfc72b638a1512c47db467b52b6def335a158ef2e5a7bb6),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -98232,6 +98340,7 @@ Section {
                         ),
                         Outline(
                             Outline {
+                                content_hash: ContentHash(831da89e812f00d7554e82d0b4f77d61e4a693e56cd547e9c5cf3a94690fff4d),
                                 child_level: 1,
                                 list_spacing: None,
                                 indents: [
@@ -98267,9 +98376,11 @@ Section {
                                 items: [
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(371ddf8309beb2bf1c9fa3e7be8a77efafb30d15b5849ba4a7cfb1cf3010ec75),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(d674a3d2608bf49d551d0becc07e8ad53aecceb2533dba7734a60f30a0e98128),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {

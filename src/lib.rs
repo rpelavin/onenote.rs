@@ -82,6 +82,7 @@ mod utils;
 pub(crate) type Reader<'a, 'b> = &'b mut reader::Reader<'a>;
 
 pub use crate::onenote::Parser;
+pub use crate::onenote::content_hash::ContentHash;
 
 /// The data that represents a OneNote notebook.
 pub mod notebook {

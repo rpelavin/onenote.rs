@@ -3,11 +3,13 @@ use crate::fsshttpb::data::exguid::ExGuid;
 use crate::one::property_set::{
     ink_container, ink_data_node, ink_stroke_node, stroke_properties_node,
 };
+use crate::onenote::content_hash::ContentHash;
 use crate::onestore::object_space::ObjectSpace;
 
 /// An ink object.
 #[derive(Clone, Debug)]
 pub struct Ink {
+    pub(crate) content_hash: ContentHash,
     pub(crate) ink_strokes: Vec<InkStroke>,
     pub(crate) bounding_box: Option<InkBoundingBox>,
 
@@ -16,6 +18,11 @@ pub struct Ink {
 }
 
 impl Ink {
+    /// A content-based hash of this ink object's property data.
+    pub fn content_hash(&self) -> ContentHash {
+        self.content_hash
+    }
+
     /// The ink strokes contained in this ink object.
     pub fn ink_strokes(&self) -> &[InkStroke] {
         &self.ink_strokes
@@ -168,12 +175,14 @@ pub(crate) fn parse_ink(ink_container_id: ExGuid, space: &ObjectSpace) -> Result
     let container_object = space
         .get_object(ink_container_id)
         .ok_or_else(|| ErrorKind::MalformedOneNoteData("ink container is missing".into()))?;
+    let content_hash = container_object.content_hash();
     let container = ink_container::parse(container_object)?;
 
     let ink_data_id = match container.ink_data {
         Some(id) => id,
         None => {
             return Ok(Ink {
+                content_hash,
                 ink_strokes: vec![],
                 bounding_box: None,
                 offset_horizontal: container.offset_from_parent_horiz,
@@ -190,6 +199,7 @@ pub(crate) fn parse_ink(ink_container_id: ExGuid, space: &ObjectSpace) -> Result
     )?;
 
     Ok(Ink {
+        content_hash,
         ink_strokes,
         bounding_box,
         offset_horizontal: container.offset_from_parent_horiz,

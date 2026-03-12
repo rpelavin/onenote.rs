@@ -11,6 +11,7 @@ use std::io::{BufReader, Read};
 use std::path::{Component, Path, PathBuf};
 
 pub(crate) mod content;
+pub(crate) mod content_hash;
 pub(crate) mod embedded_file;
 pub(crate) mod iframe;
 pub(crate) mod image;

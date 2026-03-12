@@ -1,5 +1,6 @@
 ---
 source: tests/lib.rs
+assertion_line: 34
 expression: parser.parse_section(&path).unwrap()
 ---
 Section {
@@ -8,10 +9,12 @@ Section {
         PageSeries {
             pages: [
                 Page {
+                    content_hash: ContentHash(70839be69d7f3d0d6b70c9c9ab379903b4cac1f657ed8717cc72bc6e99e28811),
                     title: Some(
                         Title {
                             contents: [
                                 Outline {
+                                    content_hash: ContentHash(0941bc5a119147ad69574883f5d5484544f976a761409b6bf8e18dd47a7bdd67),
                                     child_level: 1,
                                     list_spacing: None,
                                     indents: [
@@ -43,9 +46,11 @@ Section {
                                     items: [
                                         Element(
                                             OutlineElement {
+                                                content_hash: ContentHash(ad59499dedcc4becd16ce0cedcad9d0f5f2d97062ceaf163e95f002efd2a8191),
                                                 contents: [
                                                     RichText(
                                                         RichText {
+                                                            content_hash: ContentHash(a1d6ade4eff3fb05271ea3dba123751b563850f2332b1f75c45286876f4a67d9),
                                                             text: "Note",
                                                             text_run_formatting: [
                                                                 ParagraphStyling {
@@ -131,6 +136,7 @@ Section {
                                     ],
                                 },
                                 Outline {
+                                    content_hash: ContentHash(2a92eb19bbcc57a28e80b79d4122a9bb2daf2633241b8197b8d6e18761003787),
                                     child_level: 1,
                                     list_spacing: None,
                                     indents: [
@@ -158,9 +164,11 @@ Section {
                                     items: [
                                         Element(
                                             OutlineElement {
+                                                content_hash: ContentHash(27823bc1184e19251e5ba3f11202be91a3586967d9ff0daa1c43f604e2e35529),
                                                 contents: [
                                                     RichText(
                                                         RichText {
+                                                            content_hash: ContentHash(82f1c64c2f722f44a0727b83cc3b7da1adebc1863bb500ba986d7d6ce3ab0871),
                                                             text: "Samstag, 5. August 2023",
                                                             text_run_formatting: [
                                                                 ParagraphStyling {
@@ -247,9 +255,11 @@ Section {
                                         ),
                                         Element(
                                             OutlineElement {
+                                                content_hash: ContentHash(27823bc1184e19251e5ba3f11202be91a3586967d9ff0daa1c43f604e2e35529),
                                                 contents: [
                                                     RichText(
                                                         RichText {
+                                                            content_hash: ContentHash(fae71587bc8c03075a2639b5be24b26d0d512e86c56050c117dc235d4d455678),
                                                             text: "21:48",
                                                             text_run_formatting: [
                                                                 ParagraphStyling {
@@ -377,6 +387,7 @@ Section {
                     contents: [
                         Outline(
                             Outline {
+                                content_hash: ContentHash(cd0d14d71ede765255866d8f63f2986881158f453eee0fe7c281c7d3d818b781),
                                 child_level: 1,
                                 list_spacing: None,
                                 indents: [
@@ -410,9 +421,11 @@ Section {
                                 items: [
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(16e2f1a7857fc0f23a81c1816c0213e8bbd993576824f5327a0c2edb1ad93ae2),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(cc40b70bf68b774dc5429fa596d2d1a0ca8a3ca1017b1fe9b45bd475a2c9352e),
                                                         text: "This is rich text.",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -495,9 +508,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(f7e1fd589ce04f18f4632d66fb16a4315bf22a991742074dcc00588949134aab),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(510809e68555e8d3a18f02eebd3507db535bba9babdba3db9eb6dc05e00ae48e),
                                                         text: "The big brown fox jumps over the lazy dog.",
                                                         text_run_formatting: [
                                                             ParagraphStyling {
@@ -597,6 +612,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -773,6 +789,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -921,6 +938,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -1025,6 +1043,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -1397,6 +1416,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -1665,6 +1685,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -2209,6 +2230,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -2645,6 +2667,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -2865,6 +2888,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -2961,6 +2985,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -3017,6 +3042,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -3229,6 +3255,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -3293,6 +3320,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -3425,6 +3453,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -3513,6 +3542,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -3821,6 +3851,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -4429,6 +4460,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -5693,6 +5725,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -6177,6 +6210,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -6657,6 +6691,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -6993,6 +7028,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -7161,6 +7197,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -7357,6 +7394,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -7949,6 +7987,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -8297,6 +8336,7 @@ Section {
                         ),
                         Outline(
                             Outline {
+                                content_hash: ContentHash(5cd58b4a91e72ea011b42e1984bf50ce3e1bf7190c7e699975f27905be757701),
                                 child_level: 1,
                                 list_spacing: None,
                                 indents: [
@@ -8330,9 +8370,11 @@ Section {
                                 items: [
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(de618f6299111d4fddd76d43b130ba3b6b88f61858cdb5bbd45f4792967f9870),
                                             contents: [
                                                 Image(
                                                     Image {
+                                                        content_hash: ContentHash(a9f7bc9f4f468dd4cff1794bbd8c2bbfc9e215e657a897fe0149030657daef78),
                                                         data: Some(
                                                             [
                                                                 137,
@@ -663361,9 +663403,11 @@ Section {
                                     ),
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(de618f6299111d4fddd76d43b130ba3b6b88f61858cdb5bbd45f4792967f9870),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(c627218b0080505fe0def96e31416fd99638e44c3dbc48d4157a265a3f47b875),
                                                         text: "",
                                                         text_run_formatting: [],
                                                         text_run_indices: [],
@@ -663438,6 +663482,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -663526,6 +663571,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -663762,6 +663808,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -664146,6 +664193,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -664694,6 +664742,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -664826,6 +664875,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -664894,6 +664944,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -664986,6 +665037,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -665130,6 +665182,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -665302,6 +665355,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -665466,6 +665520,7 @@ Section {
                         ),
                         Ink(
                             Ink {
+                                content_hash: ContentHash(6323d69ffbef7faf9b2406ca7f79b496532d9effa2c8ab56fee3cf7dc22088e0),
                                 ink_strokes: [
                                     InkStroke {
                                         path: [
@@ -665634,6 +665689,7 @@ Section {
                         ),
                         Outline(
                             Outline {
+                                content_hash: ContentHash(2b0d861e267399f88d2ff65ba1fdfb6f4fd6035652240be9716c72756ead6295),
                                 child_level: 1,
                                 list_spacing: None,
                                 indents: [
@@ -665667,9 +665723,11 @@ Section {
                                 items: [
                                     Element(
                                         OutlineElement {
+                                            content_hash: ContentHash(bc4acc0af6864702eec247267719fd480b16c979db445b3cb300f8f7238c3cd4),
                                             contents: [
                                                 RichText(
                                                     RichText {
+                                                        content_hash: ContentHash(19ef57fb2fdaad69a6b42caedcb2af60d715968c5ee474e1086cb6f32dd491b8),
                                                         text: "",
                                                         text_run_formatting: [
                                                             ParagraphStyling {

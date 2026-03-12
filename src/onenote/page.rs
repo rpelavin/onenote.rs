@@ -2,6 +2,7 @@ use crate::errors::{ErrorKind, Result};
 use crate::fsshttpb::data::exguid::ExGuid;
 use crate::one::property::layout_alignment::LayoutAlignment;
 use crate::one::property_set::{page_manifest_node, page_metadata, page_node, title_node};
+use crate::onenote::content_hash::ContentHash;
 use crate::onenote::outline::{Outline, parse_outline};
 use crate::onenote::page_content::{PageContent, parse_page_content};
 use crate::onestore::object_space::ObjectSpace;
@@ -14,6 +15,7 @@ use crate::onestore::object_space::ObjectSpace;
 /// [\[MS-ONE\] 2.2.19]: https://docs.microsoft.com/en-us/openspecs/office_file_formats/ms-one/e381b7c7-b434-43a2-ba23-0d08bafd281a
 #[derive(Clone, Debug)]
 pub struct Page {
+    content_hash: ContentHash,
     title: Option<Title>,
     level: i32,
     author: Option<String>,
@@ -22,6 +24,11 @@ pub struct Page {
 }
 
 impl Page {
+    /// A content-based hash of this page's property data.
+    pub fn content_hash(&self) -> ContentHash {
+        self.content_hash
+    }
+
     /// The page's title element.
     ///
     /// See [\[MS-ONE\] 2.2.64].
@@ -149,7 +156,7 @@ pub(crate) fn parse_page(page_space: &ObjectSpace) -> Result<Page> {
     let metadata = parse_metadata(page_space)?;
     let manifest = parse_manifest(page_space)?;
 
-    let data = parse_data(manifest, page_space)?;
+    let (data, content_hash) = parse_data(manifest, page_space)?;
 
     let title = data
         .title
@@ -164,6 +171,7 @@ pub(crate) fn parse_page(page_space: &ObjectSpace) -> Result<Page> {
         .collect::<Result<_>>()?;
 
     Ok(Page {
+        content_hash,
         title,
         level,
         author: data.author.map(|author| author.into_value()),
@@ -192,13 +200,17 @@ fn parse_title(title_id: ExGuid, space: &ObjectSpace) -> Result<Title> {
     })
 }
 
-fn parse_data(manifest: page_manifest_node::Data, space: &ObjectSpace) -> Result<page_node::Data> {
+fn parse_data(
+    manifest: page_manifest_node::Data,
+    space: &ObjectSpace,
+) -> Result<(page_node::Data, ContentHash)> {
     let page_id = manifest.page;
     let page_object = space
         .get_object(page_id)
         .ok_or_else(|| ErrorKind::MalformedOneNoteData("page object is missing".into()))?;
+    let content_hash = page_object.content_hash();
 
-    page_node::parse(page_object)
+    Ok((page_node::parse(page_object)?, content_hash))
 }
 
 fn parse_manifest(space: &ObjectSpace) -> Result<page_manifest_node::Data> {

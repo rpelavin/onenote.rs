@@ -8,6 +8,7 @@ use crate::one::property_set::{
     embedded_ink_container, math_inline_object, paragraph_style_object, rich_text_node,
     text_run_data,
 };
+use crate::onenote::content_hash::ContentHash;
 use crate::onenote::ink::{Ink, InkBoundingBox, parse_ink_data};
 use crate::onenote::math_inline_object::{MathInlineObject, parse_math_inline_object};
 use crate::onenote::note_tag::{NoteTag, parse_note_tags};
@@ -31,6 +32,7 @@ use itertools::Itertools;
 /// substring.
 #[derive(Clone, Debug)]
 pub struct RichText {
+    pub(crate) content_hash: ContentHash,
     pub(crate) text: String,
 
     pub(crate) text_run_formatting: Vec<ParagraphStyling>,
@@ -51,6 +53,11 @@ pub struct RichText {
 }
 
 impl RichText {
+    /// A content-based hash of this rich text's property data.
+    pub fn content_hash(&self) -> ContentHash {
+        self.content_hash
+    }
+
     /// The paragraph text content.
     pub fn text(&self) -> &str {
         &self.text
@@ -376,6 +383,7 @@ pub(crate) fn parse_rich_text(content_id: ExGuid, space: &ObjectSpace) -> Result
     let object = space
         .get_object(content_id)
         .ok_or_else(|| ErrorKind::MalformedOneNoteData("rich text content is missing".into()))?;
+    let content_hash = object.content_hash();
     let data = rich_text_node::parse(object)?;
 
     // Parse the base paragraph style
@@ -483,6 +491,7 @@ pub(crate) fn parse_rich_text(content_id: ExGuid, space: &ObjectSpace) -> Result
     };
 
     let text = RichText {
+        content_hash,
         text,
         embedded_objects,
         text_run_formatting: styles,
@@ -506,6 +515,11 @@ fn parse_embedded_ink_data(
     space: &ObjectSpace,
     data: embedded_ink_container::Data,
 ) -> Result<EmbeddedInkContainer> {
+    let ink_data_object = space
+        .get_object(embedded_id)
+        .ok_or_else(|| ErrorKind::MalformedOneNoteData("ink data node is missing".into()))?;
+    let content_hash = ink_data_object.content_hash();
+
     let (strokes, bb) = parse_ink_data(embedded_id, space, None, None)?;
 
     let display_bb = data
@@ -522,6 +536,7 @@ fn parse_embedded_ink_data(
 
     let data = EmbeddedInkContainer {
         ink: Ink {
+            content_hash,
             ink_strokes: strokes,
             bounding_box: bb,
             offset_horizontal: data.offset_horiz,

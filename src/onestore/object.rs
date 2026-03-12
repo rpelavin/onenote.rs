@@ -2,11 +2,13 @@ use crate::errors::{ErrorKind, Result};
 use crate::fsshttpb::data::exguid::ExGuid;
 use crate::fsshttpb::data_element::object_group::ObjectGroupData;
 use crate::fsshttpb::packaging::OneStorePackaging;
+use crate::onenote::content_hash::ContentHash;
 use crate::onestore::mapping_table::MappingTable;
 use crate::onestore::object_space::GroupData;
 use crate::onestore::types::jcid::JcId;
 use crate::onestore::types::object_prop_set::ObjectPropSet;
 use crate::reader::Reader;
+use sha2::{Digest, Sha256};
 
 /// A OneNote data object.
 ///
@@ -22,6 +24,7 @@ pub(crate) struct Object<'a> {
     pub(crate) props: ObjectPropSet,
     pub(crate) file_data: Option<&'a [u8]>,
     pub(crate) mapping: MappingTable,
+    pub(crate) content_hash: ContentHash,
 }
 
 #[derive(Debug, Copy, Clone)]
@@ -50,6 +53,10 @@ impl<'a> Object<'a> {
 
     pub(crate) fn mapping(&self) -> &MappingTable {
         &self.mapping
+    }
+
+    pub(crate) fn content_hash(&self) -> ContentHash {
+        self.content_hash
     }
 }
 
@@ -149,12 +156,23 @@ impl<'a> Object<'a> {
             mapping_object_spaces,
         );
 
+        let content_hash = match file_data {
+            Some(bytes) => {
+                let mut hasher = Sha256::new();
+                hasher.update(props.property_hash);
+                hasher.update(bytes);
+                ContentHash::new(hasher.finalize().into())
+            }
+            None => ContentHash::new(props.property_hash),
+        };
+
         Ok(Object {
             context_id,
             jc_id,
             props,
             file_data,
             mapping,
+            content_hash,
         })
     }
 

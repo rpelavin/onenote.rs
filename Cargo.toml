@@ -23,6 +23,7 @@ num-traits = "0.2"
 sanitise-file-name = "1.0"
 thiserror = "2.0"
 uuid = "1.19"
+sha2 = "0.10"
 widestring = "1.2"
 
 [dev-dependencies]

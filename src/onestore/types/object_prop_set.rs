@@ -5,6 +5,7 @@ use crate::onestore::types::compact_id::CompactId;
 use crate::onestore::types::object_stream_header::ObjectStreamHeader;
 use crate::onestore::types::prop_set::PropertySet;
 use crate::onestore::types::property::{PropertyId, PropertyValue};
+use sha2::{Digest, Sha256};
 
 /// An object's properties.
 ///
@@ -17,6 +18,7 @@ pub(crate) struct ObjectPropSet {
     pub(crate) object_space_ids: Vec<CompactId>,
     pub(crate) context_ids: Vec<CompactId>,
     pub(crate) properties: PropertySet,
+    pub(crate) property_hash: [u8; 32],
 }
 
 impl ObjectPropSet {
@@ -62,6 +64,9 @@ impl ObjectPropSet {
             };
         }
 
+        let prop_bytes = reader.bytes();
+        let property_hash: [u8; 32] = Sha256::digest(prop_bytes).into();
+
         let properties = PropertySet::parse(reader)?;
 
         Ok(ObjectPropSet {
@@ -69,6 +74,7 @@ impl ObjectPropSet {
             object_space_ids,
             context_ids,
             properties,
+            property_hash,
         })
     }
 

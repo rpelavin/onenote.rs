@@ -3,6 +3,7 @@ use crate::fsshttpb::data::exguid::ExGuid;
 use crate::one::property::layout_alignment::LayoutAlignment;
 use crate::one::property_set::{PropertySetId, outline_element_node, outline_group, outline_node};
 use crate::onenote::content::{Content, parse_content};
+use crate::onenote::content_hash::ContentHash;
 use crate::onenote::list::{List, parse_list};
 use crate::onestore::object_space::ObjectSpace;
 
@@ -14,6 +15,7 @@ use crate::onestore::object_space::ObjectSpace;
 /// [\[MS-ONE\] 2.2.20]: https://docs.microsoft.com/en-us/openspecs/office_file_formats/ms-one/b25fa331-e07e-474e-99c9-b3603b7bf937
 #[derive(Clone, Debug)]
 pub struct Outline {
+    pub(crate) content_hash: ContentHash,
     pub(crate) child_level: u8,
     pub(crate) list_spacing: Option<f32>,
     pub(crate) indents: Vec<f32>,
@@ -33,6 +35,11 @@ pub struct Outline {
 }
 
 impl Outline {
+    /// A content-based hash of this outline's property data.
+    pub fn content_hash(&self) -> ContentHash {
+        self.content_hash
+    }
+
     /// Contents of this outline.
     pub fn items(&self) -> &[OutlineItem] {
         &self.items
@@ -205,6 +212,7 @@ impl OutlineGroup {
 /// [\[MS-ONE\] 2.2.21]: https://docs.microsoft.com/en-us/openspecs/office_file_formats/ms-one/d47760a6-6f1f-4fd5-b2ad-a51fe5a72c21
 #[derive(Clone, Debug)]
 pub struct OutlineElement {
+    pub(crate) content_hash: ContentHash,
     pub(crate) contents: Vec<Content>,
 
     pub(crate) list_contents: Vec<List>,
@@ -215,6 +223,11 @@ pub struct OutlineElement {
 }
 
 impl OutlineElement {
+    /// A content-based hash of this outline element's property data.
+    pub fn content_hash(&self) -> ContentHash {
+        self.content_hash
+    }
+
     /// The outline element's contents.
     pub fn contents(&self) -> &[Content] {
         &self.contents
@@ -260,6 +273,7 @@ pub(crate) fn parse_outline(outline_id: ExGuid, space: &ObjectSpace) -> Result<O
     let outline_object = space
         .get_object(outline_id)
         .ok_or_else(|| ErrorKind::MalformedOneNoteData("outline node is missing".into()))?;
+    let content_hash = outline_object.content_hash();
     let data = outline_node::parse(outline_object)?;
 
     let items = data
@@ -269,6 +283,7 @@ pub(crate) fn parse_outline(outline_id: ExGuid, space: &ObjectSpace) -> Result<O
         .collect::<Result<_>>()?;
 
     let outline = Outline {
+        content_hash,
         items,
         child_level: data.child_level,
         list_spacing: data.list_spacing,
@@ -341,6 +356,7 @@ pub(crate) fn parse_outline_element(
     let element_object = space
         .get_object(element_id)
         .ok_or_else(|| ErrorKind::MalformedOneNoteData("outline element is missing".into()))?;
+    let content_hash = element_object.content_hash();
     let data = outline_element_node::parse(element_object)?;
 
     let children = data
@@ -362,6 +378,7 @@ pub(crate) fn parse_outline_element(
         .collect::<Result<_>>()?;
 
     let element = OutlineElement {
+        content_hash,
         child_level: data.child_level,
         list_spacing: data.list_spacing,
         children,

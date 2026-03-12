@@ -2,6 +2,7 @@ use crate::errors::{ErrorKind, Result};
 use crate::fsshttpb::data::exguid::ExGuid;
 use crate::one::property::layout_alignment::LayoutAlignment;
 use crate::one::property_set::{image_node, picture_container};
+use crate::onenote::content_hash::ContentHash;
 use crate::onenote::iframe::{IFrame, parse_iframe};
 use crate::onenote::note_tag::{NoteTag, parse_note_tags};
 use crate::onestore::object_space::ObjectSpace;
@@ -13,6 +14,7 @@ use crate::onestore::object_space::ObjectSpace;
 /// [\[MS-ONE\] 2.2.24]: https://docs.microsoft.com/en-us/openspecs/office_file_formats/ms-one/b7bb4d1a-2a57-4819-9eb4-5a2ce8cf210f
 #[derive(Clone, PartialEq, PartialOrd, Debug)]
 pub struct Image {
+    pub(crate) content_hash: ContentHash,
     pub(crate) data: Option<Vec<u8>>,
     pub(crate) extension: Option<String>,
 
@@ -48,6 +50,11 @@ pub struct Image {
 }
 
 impl Image {
+    /// A content-based hash of this image's property data.
+    pub fn content_hash(&self) -> ContentHash {
+        self.content_hash
+    }
+
     /// The image's binary data.
     ///
     /// If `None` this means that the image data hasn't been uploaded yet.
@@ -200,6 +207,7 @@ pub(crate) fn parse_image(image_id: ExGuid, space: &ObjectSpace) -> Result<Image
     let node_object = space
         .get_object(image_id)
         .ok_or_else(|| ErrorKind::MalformedOneNoteData("image is missing".into()))?;
+    let content_hash = node_object.content_hash();
     let node = image_node::parse(node_object)?;
 
     let container_data = node
@@ -226,6 +234,7 @@ pub(crate) fn parse_image(image_id: ExGuid, space: &ObjectSpace) -> Result<Image
         .collect::<Result<_>>()?;
 
     let image = Image {
+        content_hash,
         data,
         extension,
         layout_max_width: node.layout_max_width,

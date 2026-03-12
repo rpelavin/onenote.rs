@@ -4,6 +4,7 @@ use crate::one::property::color::Color;
 use crate::one::property::layout_alignment::LayoutAlignment;
 use crate::one::property::outline_indent_distance::OutlineIndentDistance;
 use crate::one::property_set::{table_cell_node, table_node, table_row_node};
+use crate::onenote::content_hash::ContentHash;
 use crate::onenote::note_tag::{NoteTag, parse_note_tags};
 use crate::onenote::outline::{OutlineElement, parse_outline_element};
 use crate::onestore::object_space::ObjectSpace;
@@ -15,6 +16,7 @@ use crate::onestore::object_space::ObjectSpace;
 /// [\[MS-ONE\] 2.2.26]: https://docs.microsoft.com/en-us/openspecs/office_file_formats/ms-one/9046980a-2410-4b2d-8a35-ec06e55648e0
 #[derive(Clone, Debug)]
 pub struct Table {
+    pub(crate) content_hash: ContentHash,
     pub(crate) rows: u32,
     pub(crate) cols: u32,
     pub(crate) contents: Vec<TableRow>,
@@ -31,6 +33,11 @@ pub struct Table {
 }
 
 impl Table {
+    /// A content-based hash of this table's property data.
+    pub fn content_hash(&self) -> ContentHash {
+        self.content_hash
+    }
+
     /// The number of rows in this table.
     pub fn rows(&self) -> u32 {
         self.rows
@@ -168,6 +175,7 @@ pub(crate) fn parse_table(table_id: ExGuid, space: &ObjectSpace) -> Result<Table
     let table_object = space
         .get_object(table_id)
         .ok_or_else(|| ErrorKind::MalformedOneNoteData("table object is missing".into()))?;
+    let content_hash = table_object.content_hash();
     let data = table_node::parse(table_object)?;
 
     let contents = data
@@ -177,6 +185,7 @@ pub(crate) fn parse_table(table_id: ExGuid, space: &ObjectSpace) -> Result<Table
         .collect::<Result<_>>()?;
 
     let table = Table {
+        content_hash,
         rows: data.row_count,
         cols: data.col_count,
         contents,

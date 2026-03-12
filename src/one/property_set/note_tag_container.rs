@@ -84,9 +84,11 @@ impl Data {
                 object_space_ids: Self::get_object_space_ids(props, object)?,
                 context_ids: vec![],
                 properties: props.clone(),
+                property_hash: [0u8; 32],
             },
             file_data: None,
             mapping: object.mapping.clone(),
+            content_hash: object.content_hash,
         })
     }
 
