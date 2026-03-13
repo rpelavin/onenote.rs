@@ -7,8 +7,12 @@ use std::fmt;
 /// when OneNote reorganizes its internal storage and CompactId-to-ExGuid
 /// mappings shift.
 ///
-/// The hash covers the raw PropertySet bytes (property IDs and values) but
-/// excludes CompactId reference arrays, which are the source of instability.
+/// The hash is computed from canonical (sorted by property ID) parsed property
+/// values rather than raw PropertySet bytes. This makes it immune to property
+/// reordering that occurs when OneNote re-serializes object groups on save.
+/// Timestamp properties (creation time, last modified, etc.) are excluded since
+/// they change when OneNote re-serializes even unmodified objects.
+///
 /// For objects that carry file data (images, embedded files), the file data
 /// bytes are also included in the hash.
 #[derive(Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash)]

@@ -64,10 +64,15 @@ impl ObjectPropSet {
             };
         }
 
-        let prop_bytes = reader.bytes();
-        let property_hash: [u8; 32] = Sha256::digest(prop_bytes).into();
-
         let properties = PropertySet::parse(reader)?;
+
+        // Hash canonical (sorted, timestamp-excluded) property values rather
+        // than raw bytes.  Raw bytes are unstable because OneNote re-serializes
+        // entire object groups on save, potentially reordering properties and
+        // updating timestamps even for unmodified objects.
+        let mut canonical = Vec::new();
+        properties.append_canonical_bytes(&mut canonical);
+        let property_hash: [u8; 32] = Sha256::digest(&canonical).into();
 
         Ok(ObjectPropSet {
             object_ids,

@@ -45,4 +45,39 @@ impl PropertySet {
     pub(crate) fn values_with_index(&self) -> impl Iterator<Item = &(usize, PropertyValue)> {
         self.values.values()
     }
+
+    /// Appends a canonical byte representation of this property set to a buffer.
+    ///
+    /// Properties are sorted by their 26-bit identifier to produce a
+    /// deterministic output regardless of serialization order in the file.
+    /// Timestamp properties are excluded since they change when OneNote
+    /// re-serializes object groups even for unmodified content.
+    pub(crate) fn append_canonical_bytes(&self, buf: &mut Vec<u8>) {
+        let mut entries: Vec<_> = self.values.iter().collect();
+        entries.sort_by_key(|(id, _)| *id);
+
+        for (id, (_, value)) in entries {
+            if is_excluded_property(*id) {
+                continue;
+            }
+            buf.extend_from_slice(&id.to_le_bytes());
+            value.append_canonical_bytes(buf);
+        }
+    }
+}
+
+/// Property IDs (26-bit, after masking with 0x3FFFFFF) that are excluded from
+/// the content hash because they change across re-serializations of unchanged
+/// content.
+fn is_excluded_property(id: u32) -> bool {
+    matches!(
+        id,
+        0x1D09  // CreationTimeStamp
+        | 0x1D7A // LastModifiedTime
+        | 0x1D77 // LastModifiedTimeStamp
+        | 0x1C65 // TopologyCreationTimeStamp
+        | 0x346E // NoteTagCreated
+        | 0x346F // NoteTagCompleted
+        | 0x346B // TaskTagDueDat
+    )
 }

@@ -206,6 +206,44 @@ impl PropertyId {
     }
 }
 
+impl PropertyValue {
+    /// Appends a canonical byte representation of this value to a buffer.
+    ///
+    /// The representation is deterministic regardless of how the property was
+    /// serialized in the OneNote file. Nested PropertySets are recursively
+    /// canonicalized.
+    pub(crate) fn append_canonical_bytes(&self, buf: &mut Vec<u8>) {
+        match self {
+            PropertyValue::Empty
+            | PropertyValue::ObjectId
+            | PropertyValue::ObjectSpaceId
+            | PropertyValue::ContextId => {}
+            PropertyValue::Bool(v) => buf.push(*v as u8),
+            PropertyValue::U8(v) => buf.push(*v),
+            PropertyValue::U16(v) => buf.extend_from_slice(&v.to_le_bytes()),
+            PropertyValue::U32(v) => buf.extend_from_slice(&v.to_le_bytes()),
+            PropertyValue::U64(v) => buf.extend_from_slice(&v.to_le_bytes()),
+            PropertyValue::Vec(data) => {
+                buf.extend_from_slice(&(data.len() as u32).to_le_bytes());
+                buf.extend_from_slice(data);
+            }
+            PropertyValue::ObjectIds(c)
+            | PropertyValue::ObjectSpaceIds(c)
+            | PropertyValue::ContextIds(c) => buf.extend_from_slice(&c.to_le_bytes()),
+            PropertyValue::PropertyValues(id, sets) => {
+                buf.extend_from_slice(&id.value().to_le_bytes());
+                buf.extend_from_slice(&(sets.len() as u32).to_le_bytes());
+                for set in sets {
+                    set.append_canonical_bytes(buf);
+                }
+            }
+            PropertyValue::PropertySet(set) => {
+                set.append_canonical_bytes(buf);
+            }
+        }
+    }
+}
+
 impl fmt::Debug for PropertyId {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         write!(f, "PropertyId(0x{:08X})", self.0)
